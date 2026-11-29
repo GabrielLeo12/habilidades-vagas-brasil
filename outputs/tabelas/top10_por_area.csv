@@ -1,0 +1,101 @@
+﻿area,posicao,habilidade,pct
+Dados,1,SQL,73.7
+Dados,2,Python,60.3
+Dados,3,Power BI,48.9
+Dados,4,IA,33.3
+Dados,5,Excel,29.2
+Dados,6,Inglês,26.0
+Dados,7,Databricks,24.6
+Dados,8,Git,22.0
+Dados,9,Azure,21.6
+Dados,10,AWS,21.2
+Tecnologia,1,SQL,36.3
+Tecnologia,2,Git,29.9
+Tecnologia,3,Inglês,24.0
+Tecnologia,4,IA,22.2
+Tecnologia,5,JavaScript / TypeScript,21.1
+Tecnologia,6,AWS,20.8
+Tecnologia,7,Python,20.1
+Tecnologia,8,Azure,17.8
+Tecnologia,9,Scrum / Ágil,16.0
+Tecnologia,10,Docker,15.4
+Finanças,1,Conciliações (bancária e contábil),57.0
+Finanças,2,Excel,56.5
+Finanças,3,SPED / obrigações fiscais,29.2
+Finanças,4,ERP (qualquer sistema),29.0
+Finanças,5,Pacote Office,15.9
+Finanças,6,SAP,11.7
+Finanças,7,Power BI,11.6
+Finanças,8,IFRS / CPC,10.0
+Finanças,9,Inglês,9.3
+Finanças,10,Totvs / Protheus,9.1
+RH,1,Folha de pagamento,50.4
+RH,2,Excel,38.5
+RH,3,Legislação trabalhista,32.2
+RH,4,Pacote Office,21.6
+RH,5,eSocial,18.4
+RH,6,SPED / obrigações fiscais,12.4
+RH,7,Inglês,6.0
+RH,8,Totvs / Protheus,5.5
+RH,9,Power BI,4.3
+RH,10,Domínio (contábil),4.1
+Vendas,1,CRM (qualquer sistema),36.3
+Vendas,2,Excel,15.1
+Vendas,3,CNH,13.0
+Vendas,4,Pacote Office,11.6
+Vendas,5,Disponibilidade para viajar,9.4
+Vendas,6,Inglês,8.6
+Vendas,7,IA,4.4
+Vendas,8,HubSpot,3.4
+Vendas,9,Salesforce,3.2
+Vendas,10,Power BI,3.1
+Marketing,1,CRM (qualquer sistema),24.2
+Marketing,2,Excel,22.8
+Marketing,3,Canva,19.1
+Marketing,4,IA,18.9
+Marketing,5,Meta Ads,18.9
+Marketing,6,Google Ads,17.7
+Marketing,7,Google Analytics,13.9
+Marketing,8,Inglês,13.1
+Marketing,9,SEO,12.7
+Marketing,10,Adobe (Photoshop / Illustrator),11.4
+Operações e logística,1,Excel,54.5
+Operações e logística,2,ERP (qualquer sistema),24.1
+Operações e logística,3,Pacote Office,20.1
+Operações e logística,4,Inglês,18.2
+Operações e logística,5,Power BI,17.4
+Operações e logística,6,SAP,13.8
+Operações e logística,7,WMS / TMS,8.4
+Operações e logística,8,Lean / Six Sigma,6.4
+Operações e logística,9,IA,6.0
+Operações e logística,10,Totvs / Protheus,5.8
+Atendimento e CS,1,CRM (qualquer sistema),24.2
+Atendimento e CS,2,Excel,18.4
+Atendimento e CS,3,Pacote Office,14.6
+Atendimento e CS,4,Inglês,10.0
+Atendimento e CS,5,IA,7.1
+Atendimento e CS,6,Espanhol,4.9
+Atendimento e CS,7,HubSpot,4.7
+Atendimento e CS,8,Google Workspace,4.5
+Atendimento e CS,9,Power BI,4.1
+Atendimento e CS,10,Zendesk,3.2
+Produto e design,1,IA,34.5
+Produto e design,2,Adobe (Photoshop / Illustrator),32.6
+Produto e design,3,Figma,21.0
+Produto e design,4,Inglês,20.5
+Produto e design,5,Scrum / Ágil,19.8
+Produto e design,6,Canva,8.6
+Produto e design,7,Jira,7.3
+Produto e design,8,SQL,7.0
+Produto e design,9,Lean / Six Sigma,4.9
+Produto e design,10,CRM (qualquer sistema),4.9
+Administrativo,1,Excel,43.5
+Administrativo,2,Pacote Office,31.4
+Administrativo,3,Inglês,7.7
+Administrativo,4,Conciliações (bancária e contábil),5.7
+Administrativo,5,ERP (qualquer sistema),5.0
+Administrativo,6,SAP,3.5
+Administrativo,7,Folha de pagamento,3.3
+Administrativo,8,Power BI,2.6
+Administrativo,9,CRM (qualquer sistema),2.3
+Administrativo,10,Espanhol,2.1
